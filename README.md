@@ -1,1 +1,2 @@
 The uploaded files include our final PowerPoint presentation that my SQL team delivered to the Data Analytics Club at California State University San Bernardino in May of 2025.  Also included is the original dataset, some screenshots from our PowerPoint, and screenshots of some of our SQL scripts and of their corresponding output.
+Please see the file called "Data Analytics Academy SQL final presentation - Spring 2025 - FINAL COPY.pptx" for the complete presentation on our work.
