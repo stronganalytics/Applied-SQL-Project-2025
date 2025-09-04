@@ -18,3 +18,9 @@ The uploaded files include our final PowerPoint presentation that my SQL team de
 ![SPRING 2025 SQL - Deeper Insights - shipping modes - slide 18 of 19](https://github.com/user-attachments/assets/4e2db873-1d69-457c-80c1-51f4dca2f3ba)
 
 ![SPRING 2025 SQL - final results slide 19 of 19](https://github.com/user-attachments/assets/8771c0b6-ca7b-418d-ab1e-cb89339ee146)
+
+Shipping service and VIP loyalty program strategy: From our study, we noticed that our same-day shipping service is the shipping option least used by customers.  We determined that we can promote its use by offering same-day shipping to our top customers as part of a loyalty program.
+
+Distribution strategy: Based on what we found our top selling cities to be, we determined that New York City, Los Angeles, and northern California would be our best locations for distribution centers.  We would want to ensure a strong supply of our top products prior to the peak months of September to December (our top products and peak months having been discovered from our SQL analysis.)
+
+Marketing strategy: Based on what we found our top selling months to be, we determined to prioritize our marketing budget on the range of August to December.
