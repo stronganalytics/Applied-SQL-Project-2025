@@ -1,4 +1,4 @@
-The uploaded files include our final PowerPoint presentation that my SQL team delivered to the Data Analytics Club at California State University San Bernardino in May of 2025 and the original dataset from Kaggle.com.  Below are some screenshots from our PowerPoint, which contain screenshots of some of our SQL scripts and of their corresponding output.
+The uploaded files include our final PowerPoint presentation that my SQL team delivered to the Data Analytics Club at California State University San Bernardino in May of 2025 and the original dataset from Kaggle.com.  Below are some screenshots of selected slides from our PowerPoint, which contain screenshots of some of our SQL scripts and of their corresponding output.
 
 
 ![SPRING 2025 SQL - data cleansing slide 4 of 19](https://github.com/user-attachments/assets/1b0ebeb7-57f4-4947-bd84-0275f2fa6e46)
