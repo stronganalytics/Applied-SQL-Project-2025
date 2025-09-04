@@ -9,6 +9,8 @@ The uploaded files include our final PowerPoint presentation that my SQL team de
 
 ![SPRING 2025 SQL - Exploratory Data Analysis months slide 8 of 19](https://github.com/user-attachments/assets/dbeecbf8-c0c2-42af-9333-1534e593b278)
 
+![SPRING 2025 SQL - Deeper Insights - customers - slide 13 of 19](https://github.com/user-attachments/assets/2c01634f-e024-4b8d-8382-80cdb402fa04)
+
 ![SPRING 2025 SQL - Deeper Insights - location - slide 15 of 19](https://github.com/user-attachments/assets/fb46ac89-44ef-4f64-a3b8-2c36614c9a35)
 
 ![SPRING 2025 SQL - Deeper Insights - shipping modes - slide 18 of 19](https://github.com/user-attachments/assets/4e2db873-1d69-457c-80c1-51f4dca2f3ba)
