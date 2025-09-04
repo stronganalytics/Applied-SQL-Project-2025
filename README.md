@@ -1,6 +1,4 @@
 
-![Spring2025GroupPresentationPhoto](https://github.com/user-attachments/assets/1124afce-684c-4448-9b37-6bfb4d88d7bc)
-
 With the Data Analytics Club at California State University San Bernardino, I was the leader of the three student SQL analysis project team.  I coordinated our schedules and communicated our meeting times and project milestone goals during the Spring 2025 semester.  We spent time individually and together, running SQL queries and studying our project dataset.  We then prepared a PowerPoint presentation with our findings, and presented it to our peers at the end of the semester.  Below are some screenshots of selected slides from our PowerPoint, which contain screenshots of some of our SQL scripts and of their corresponding output.
 
 
@@ -27,3 +25,5 @@ Shipping service and VIP loyalty program strategy: From our study, we noticed th
 Distribution strategy: Based on what we found our top selling cities to be, we determined that New York City, Los Angeles, and northern California would be our best locations for distribution centers.  We would want to ensure a strong supply of our top products prior to the peak months of September to December (our top products and peak months having been discovered from our SQL analysis.)
 
 Marketing strategy: Based on what we found our top selling months to be, we determined to prioritize our marketing budget on the range of August to December.
+
+![Spring2025GroupPresentationPhoto](https://github.com/user-attachments/assets/1124afce-684c-4448-9b37-6bfb4d88d7bc)
