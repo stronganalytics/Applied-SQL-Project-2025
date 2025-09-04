@@ -13,6 +13,8 @@ The uploaded files include our final PowerPoint presentation that my SQL team de
 
 ![SPRING 2025 SQL - Deeper Insights - location - slide 15 of 19](https://github.com/user-attachments/assets/fb46ac89-44ef-4f64-a3b8-2c36614c9a35)
 
+![SPRING 2025 SQL - Deeper Insights - products - slide 9 of 19](https://github.com/user-attachments/assets/292f8720-44c7-4092-8385-e468c8329f8f)
+
 ![SPRING 2025 SQL - Deeper Insights - shipping modes - slide 18 of 19](https://github.com/user-attachments/assets/4e2db873-1d69-457c-80c1-51f4dca2f3ba)
 
 ![SPRING 2025 SQL - final results slide 19 of 19](https://github.com/user-attachments/assets/8771c0b6-ca7b-418d-ab1e-cb89339ee146)
