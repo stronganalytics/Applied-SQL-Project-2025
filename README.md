@@ -1,2 +1,17 @@
 The uploaded files include our final PowerPoint presentation that my SQL team delivered to the Data Analytics Club at California State University San Bernardino in May of 2025.  Also included is the original dataset, some screenshots from our PowerPoint, and screenshots of some of our SQL scripts and of their corresponding output.
 Please see the file called "Data Analytics Academy SQL final presentation - Spring 2025 - FINAL COPY.pptx" for the complete presentation on our work.
+
+
+![SPRING 2025 SQL - data cleansing slide 4 of 19](https://github.com/user-attachments/assets/1b0ebeb7-57f4-4947-bd84-0275f2fa6e46)
+
+![SPRING 2025 SQL - Exploratory Data Analysis slide 6 of 19](https://github.com/user-attachments/assets/0946fc51-c3ab-430e-9565-27f008baa5f0)
+
+![SPRING 2025 SQL - Exploratory Data Analysis - states - slide 7 of 19](https://github.com/user-attachments/assets/7345994e-524c-4be6-a7f4-bcc17336b976)
+
+![SPRING 2025 SQL - Exploratory Data Analysis months slide 8 of 19](https://github.com/user-attachments/assets/dbeecbf8-c0c2-42af-9333-1534e593b278)
+
+![SPRING 2025 SQL - Deeper Insights - location - slide 15 of 19](https://github.com/user-attachments/assets/fb46ac89-44ef-4f64-a3b8-2c36614c9a35)
+
+![SPRING 2025 SQL - Deeper Insights - shipping modes - slide 18 of 19](https://github.com/user-attachments/assets/4e2db873-1d69-457c-80c1-51f4dca2f3ba)
+
+![SPRING 2025 SQL - final results slide 19 of 19](https://github.com/user-attachments/assets/8771c0b6-ca7b-418d-ab1e-cb89339ee146)
