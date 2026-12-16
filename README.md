@@ -8,6 +8,7 @@ Project Type: Team-based exploratory data analysis
 My Role: Team Lead and SQL Analyst
 
 Dataset: Retail/e-commerce dataset from Kaggle
+
 Objective: Use SQL to clean and explore transactional data, identify business patterns, and develop actionable recommendations.
 
 ----------------------------------------
