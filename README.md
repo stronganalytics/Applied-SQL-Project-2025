@@ -1,5 +1,15 @@
 # SQL Applied Team Project
 
+---------------------------------------
+
+Tools: PostgreSQL, Microsoft PowerPoint
+Project Type: Team-based exploratory data analysis
+Role: Team Lead and SQL Analyst
+Dataset: Retail/e-commerce dataset from Kaggle
+Objective: Use SQL to clean and explore transactional data, identify business patterns, and develop actionable recommendations.
+
+----------------------------------------
+
 With the Data Analytics Club at California State University San Bernardino, I was the leader of the three student SQL analysis project team.  I coordinated our schedules and communicated our meeting times and project milestone goals during the Spring 2025 semester.  We spent time individually and together, running SQL queries and studying our project dataset.  We then prepared a PowerPoint presentation with our findings, and presented it to our peers at the end of the semester.  Below are some screenshots of selected slides from our PowerPoint, which contain screenshots of some of our SQL scripts and of their corresponding output.
 
 
