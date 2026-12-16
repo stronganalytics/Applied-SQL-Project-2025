@@ -1,6 +1,5 @@
 # SQL Applied Team Project
 
----------------------------------------
 
 Tools: PostgreSQL, Microsoft PowerPoint
 Project Type: Team-based exploratory data analysis
